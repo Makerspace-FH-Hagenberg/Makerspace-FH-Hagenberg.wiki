@@ -51,7 +51,7 @@ Das Slicen dauert ggf. einige Zeit und wird mit diesem Fenster abgeschlossen:
 **Den `Estimated Price` bitte in die Makerspace-Kassa einzahlen, oder auf das Konto überweisen.**
 Ein Klick auf `Preview` schadet nicht, da man hier eine Vorschau des Drucks erhält (Dauert ggf. etwas länger).
 Hier noch einmal überprüfen, ob keine Artefakte gedruckt werden, die man nicht beabsichtigt. Die blaue Linie entsteht durch die einstellung `Skirt` und dient etwas Filament durch den Extruder zu fördern, bevor der Druck startet.
-Ist man mit dem Preview zufrieden, so kann die Datei an den Drucker gesendet werden. **Wichtig: Immer die Datei mit der eigenen Matrikelnummer voran ergänzen sxxxxxxxxxx_**
+Ist man mit dem Preview zufrieden, so kann die Datei an den Drucker gesendet werden (`Upload to Printer`). **Wichtig: Immer die Datei mit der eigenen Matrikelnummer voran ergänzen sxxxxxxxxxx_**
 
 ![image](https://user-images.githubusercontent.com/42815353/166267857-68b4eb0a-2d56-4975-a9ad-428e320f6f47.png)
 
